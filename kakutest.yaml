@@ -9,6 +9,8 @@ radiolib:
   mosi_pin: 8
   miso_pin: 7
   cs_pin: 5
+  gdo0_pin: 4
+  gdo2_pin: 3
 
 kakuhub:
   radiolib_radio_id: radiolib_1

@@ -1,5 +1,6 @@
 #pragma once
 
+#include <cstdint>
 #include "RadioLib.h"
 #include "esphome/core/component.h"
 #include "esphome/core/gpio.h"
@@ -17,6 +18,10 @@ class RadiolibComponent : public Component {
   void set_cs(GPIOPin *pin) { this->cs_ = pin; };
   void set_gdo0(GPIOPin *pin) { this->gdo0_ = pin; };
   void set_gdo2(GPIOPin *pin) { this->gdo2_ = pin; };
+  int16_t radio_state;
+  CC1101 *get_radio();
+  int gdo0_num;
+  int gdo2_num;
 
  protected:
   GPIOPin *clk_;
@@ -26,6 +31,7 @@ class RadiolibComponent : public Component {
   GPIOPin *gdo0_;
   GPIOPin *gdo2_;
   CC1101 *radio_;
+  Module *mod_;
 };
 }  // namespace radiolib_component
 }  // namespace esphome

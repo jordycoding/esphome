@@ -14,6 +14,12 @@ class KakuhubComponent : public Component {
 
  protected:
   radiolib_component::RadiolibComponent *radio_;
+  CC1101 *cc1101_radio_;
+
+ private:
+  void init_radio_();
+  static void show_code(unsigned int period, unsigned long address, unsigned long group_bit, unsigned long unit,
+                        unsigned long switch_type, boolean dim_level_present, byte dim_level);
 };
 }  // namespace kakuhub_component
 }  // namespace esphome

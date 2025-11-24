@@ -22,3 +22,10 @@ async def to_code(config):
     var = cg.new_Pvariable(config[CONF_ID])
     await cg.register_component(var, config)
     cg.add(var.set_radio(radio))
+
+
+cg.add_library(
+    name="NewRemoteSwitch",
+    repository="https://github.com/1technophile/NewRemoteSwitch",
+    version=None,
+)

@@ -10,8 +10,8 @@ from esphome.const import (
 )
 
 DEPENDENCIES = ["spi"]
-CONF_GDO0_PIN = "GDO0_PIN"
-CONF_GDO2_PIN = "GDO2_PIN"
+CONF_GDO0_PIN = "gdo0_pin"
+CONF_GDO2_PIN = "gdo2_pin"
 
 radiolib_component_ns = cg.esphome_ns.namespace("radiolib_component")
 RadiolibComponent = radiolib_component_ns.class_("RadiolibComponent", cg.Component)
