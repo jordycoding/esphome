@@ -1,0 +1,14 @@
+packages:
+  device: !include device.yaml
+
+spi:
+
+radiolib:
+  id: radiolib_1
+  clk_pin: 44
+  mosi_pin: 8
+  miso_pin: 7
+  cs_pin: 5
+
+kakuhub:
+  radiolib_radio_id: radiolib_1

@@ -1,0 +1,27 @@
+esphome:
+  name: kakutest
+  build_path: build/kakutest
+
+esp32:
+  board: esp32-s3-devkitc-1
+  framework:
+    type: arduino
+
+logger:
+api:
+ota:
+  - platform: esphome
+    password: 1234
+
+wifi:
+  ssid: "JVA"
+  password: "GLAtzPG9AuZntn"
+
+external_components:
+  - source:
+      type: local
+      path: components
+    components:
+      - radiolib
+      - kakuhub
+    refresh: always
